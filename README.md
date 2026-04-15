@@ -40,21 +40,6 @@ class Solution {
 ⚠️ Notes
 Using + in loop is less efficient (creates new strings repeatedly)
 Prefer StringBuilder for better performance in real-world scenarios
-💡 Optimized Alternative Using StringBuilder
-class Solution {
-    String removeSpaces(String s) {
-        String[] words = s.trim().split("\\s+");
-        StringBuilder sb = new StringBuilder();
-        for (String word : words) {
-            sb.append(word);
-        }
-        return sb.toString();
-    }
-}
-📚 Summary
-Best approach: split + join
-Most optimized: StringBuilder
-Handles multiple spaces efficiently
 
-Author
+Author 
 Sanjeev Sharma
